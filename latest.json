@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0-beta.16",
+  "build": 1103,
+  "date": "2026-12-08T06:48:35Z",
+  "notes": "Pilothouse 0.2.0-beta.16\n",
+  "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.16",
+  "critical": false,
+  "min_client": null,
+  "min_agentd": null,
+  "client": {
+    "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.16/Pilothouse-0.2.0-beta.16.zip",
+    "sha256": "00cff51390f1bd004af58eda64d0ea98016bbdf40e03a07061a9e1ba7d214908",
+    "size": 16831892
+  }
+}
