@@ -1,15 +1,15 @@
 {
-  "version": "0.2.0-beta.17",
-  "build": 1123,
-  "date": "2026-12-09T14:56:34Z",
-  "notes": "## 0.2.0-beta.17\n\n- 计费修正：空闲结束的时间不会早于最后一次活动前 11 分钟；同一小时内已封顶的用量，重新开始后仍然保持封顶；超时结束只按实际用量收费。\n- 座位：空闲结束后新开对话会先确认旧回合已停止；新增座位状态接口；余额不足时及时显示「已挂起」。\n- 客户端：会话列表加载前提交的提示会排队，加载完再发送；草稿不丢。\n- 发版：只能从 main 发布，并核对更新源仓库。\n",
-  "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.17",
+  "version": "0.2.0-beta.18",
+  "build": 1182,
+  "date": "2026-12-10T15:51:07Z",
+  "notes": "## Pilothouse 0.2.0-beta.18\n\n- 我的账户：新增「怎么计费」说明——发出第一条消息就开始计时、先扣 $1（含本小时 $1 的模型用量）；10 分钟没有对话自动结束，再发会重新扣 $1；建议一口气聊完。\n- 我的账户：新增「使用记录」，按会话列出时长、扣费和模型用量；赠送记录显示是首充赠送、邀请奖励还是被邀请奖励。\n- 我的账户：新增「邀请好友」——邀请码、复制、分享；好友首次充值前填你的码，首充到账后你们各得 $5（邀请人累计最多 $25）。\n- 按时计费主机上，输入框上方提示「发送后开始计时，先扣 $1」。\n- 主机列表标出 本机 / 自有 / 标准包月 / 高级包月 / 按时；「Pilothouse 账户」设置并入「我的账户」。\n",
+  "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.18",
   "critical": false,
   "min_client": null,
   "min_agentd": null,
   "client": {
-    "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.17/Pilothouse-0.2.0-beta.17.zip",
-    "sha256": "1c9fac892fbdc21ad2e655d706d9ea3ab19ca35dd833a0e7fdb674ee2a837c16",
-    "size": 16857865
+    "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.18/Pilothouse-0.2.0-beta.18.zip",
+    "sha256": "596db732bb5db3daae146a966c28f2d40a53ab1062a7192542dea5b33ce38753",
+    "size": 17066464
   }
 }
