@@ -1,15 +1,15 @@
 {
-  "version": "0.2.0-beta.18",
-  "build": 1182,
-  "date": "2026-12-10T15:51:07Z",
-  "notes": "## Pilothouse 0.2.0-beta.18\n\n- 我的账户：新增「怎么计费」说明——发出第一条消息就开始计时、先扣 $1（含本小时 $1 的模型用量）；10 分钟没有对话自动结束，再发会重新扣 $1；建议一口气聊完。\n- 我的账户：新增「使用记录」，按会话列出时长、扣费和模型用量；赠送记录显示是首充赠送、邀请奖励还是被邀请奖励。\n- 我的账户：新增「邀请好友」——邀请码、复制、分享；好友首次充值前填你的码，首充到账后你们各得 $5（邀请人累计最多 $25）。\n- 按时计费主机上，输入框上方提示「发送后开始计时，先扣 $1」。\n- 主机列表标出 本机 / 自有 / 标准包月 / 高级包月 / 按时；「Pilothouse 账户」设置并入「我的账户」。\n",
-  "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.18",
+  "version": "0.2.0-beta.19",
+  "build": 1194,
+  "date": "2026-12-11T04:05:12Z",
+  "notes": "## 0.2.0-beta.19\n\n- **登录改到默认浏览器**：点「登录」后在你常用的浏览器里打开 iDoris Passport 登录页，不再弹出一个很大的单独窗口。登录完成后会自动回到 Pilothouse。浏览器没打开的话，可以点「重新打开登录页」，也可以「取消」。\n- 修正：登录完成跳回 App 时，不会再多开一个主窗口。\n- 按时座位支持 **Fable 5.2** 模型（复杂设计和调研用）。\n- 账单页和计费说明的措辞更新。\n",
+  "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.19",
   "critical": false,
   "min_client": null,
   "min_agentd": null,
   "client": {
-    "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.18/Pilothouse-0.2.0-beta.18.zip",
-    "sha256": "596db732bb5db3daae146a966c28f2d40a53ab1062a7192542dea5b33ce38753",
-    "size": 17066464
+    "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.19/Pilothouse-0.2.0-beta.19.zip",
+    "sha256": "aa147e0b8d29fa77050f55807367df057e8f0a5dbdec266eb26048f1da572cdc",
+    "size": 17092797
   }
 }
