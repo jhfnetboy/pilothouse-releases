@@ -1,15 +1,15 @@
 {
-  "version": "0.2.0-beta.21",
-  "build": 1227,
-  "date": "2026-12-12T10:06:38Z",
-  "notes": "## 0.2.0-beta.21\n\n- 托管主机不用再装 Tailscale：「添加到我的主机」后，Mac 版会经 Cloudflare 隧道直接连上按小时座位，和手机 App 一样。\n- 设置里这类机器多了「连接方式：自动 / Cloudflare / Tailscale」。默认「自动」：装了 Tailscale 且连得通就走 Tailscale，否则走 Cloudflare。已经添加过的托管主机会自动补上隧道地址，不用重新添加。\n\n---\n\n- Hosted hosts no longer need Tailscale: after Add to My Hosts, the Mac app reaches hourly seats through the Cloudflare tunnel, like the phone app.\n- Settings has a new Connection setting for these machines: Auto / Cloudflare / Tailscale. Auto (the default) uses Tailscale when it is installed and reachable, otherwise Cloudflare. Hosted hosts you already added pick up their tunnel address automatically.\n",
-  "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.21",
+  "version": "0.2.0-beta.22",
+  "build": 1242,
+  "date": "2026-12-12T15:22:24Z",
+  "notes": "## 0.2.0-beta.22\n\n- 托管座位默认走 Cloudflare 连接，不用装 Tailscale；开着 VPN 或代理（Clash、Surge 等）也能正常添加和连接。修复了开着这类代理时「添加到我的主机」报 `Connection closed by 198.18.x.x` 的问题。\n- 设置里「连接方式」改为 Cloudflare（默认）/ 自动 / Tailscale。之前保存的「自动」升级后按 Cloudflare 处理，不用改设置。手动选「自动」时，只有真的连上座位的 SSH 服务才走 Tailscale，否则走 Cloudflare。\n\n---\n\n- Hosted seats now connect through Cloudflare by default, no Tailscale needed, and work with a VPN or proxy (Clash, Surge and the like) turned on. Fixes `Connection closed by 198.18.x.x` when adding a hosted host with such a proxy running.\n- Settings → Connection is now Cloudflare (default) / Auto / Tailscale. A previously saved Auto becomes Cloudflare after the update. If you pick Auto yourself, Tailscale is used only when the seat's SSH server actually answers; otherwise Cloudflare.\n",
+  "base": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.22",
   "critical": false,
   "min_client": null,
   "min_agentd": null,
   "client": {
-    "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.21/Pilothouse-0.2.0-beta.21.zip",
-    "sha256": "9718480cb489e61688e23fd9745d9029f56b1f31e8867a6d9144368099eba47c",
-    "size": 17308759
+    "url": "https://github.com/jhfnetboy/pilothouse-releases/releases/download/v0.2.0-beta.22/Pilothouse-0.2.0-beta.22.zip",
+    "sha256": "64c265d1d196cca8d526e6f624e4ace107123d716d98d95f18944a46d4d1f8df",
+    "size": 17312341
   }
 }
